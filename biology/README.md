@@ -1,0 +1,29 @@
+# Cell2Clinic Figure 8 — exploratory biological interpretation
+
+## Inputs
+Place the four original ZIP archives in a single directory: Cell2Clinic_pseudobulk_results.zip, Cell2Clinic_pilot38_results.zip, Cell2Clinic_COMBAT_pseudobulk.zip, Cell2Clinic_COMBAT_results.zip. The script checks the sampled-cell SHA-256, donor order, sample IDs and severity labels. No new cellular inference is required.
+
+For the complete figure, download the official 50-set Human Hallmark symbol GMT (MSigDB release 2025.1.Hs, deliberately pinned for reproducibility):
+https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2025.1.Hs/h.all.v2025.1.Hs.symbols.gmt
+Consult MSigDB's use terms before redistribution. The gene-set file is not bundled.
+
+```bash
+python figure8.py --root /path/to/archives --out results --gmt /path/to/h.all.v2025.1.Hs.symbols.gmt
+```
+Without `--gmt` only panels a and b are produced. Requirements: numpy, pandas, scipy, scikit-learn, matplotlib, threadpoolctl, Pillow.
+
+## Methods
+- Independent donor-level, cohort-specific analyses. Full pooled pseudobulk primary; matched pseudobulk sensitivity. Complete-case analyses; age may be approximated from bins. No missing-value imputation in this exploratory analysis.
+- Common unique Ensembl IDs; CPM denominator uses the entire original gene library in each cohort. Require CPM >=1 in >=20% of complete-case donors in each cohort, irrespective of label. Fit ordinary linear models to log2(CPM+1), with severity (0/1) as predictor, age, sex, days from symptom onset and site fixed effects (Stephenson). Ordinary t-based confidence intervals and two-sided p values. This is exploratory log-CPM regression, not a count-based DESeq2/edgeR analysis; pooled results can reflect cellular composition. No causal inference.
+- Report cohort-specific BH q values; a conservative directional conjunction p is the maximum of the two cohort p values for concordant effects, and 1 otherwise. Apply BH across genes to this conjunction p. These exploratory q values rely on the usual BH dependence assumptions. Panels a/b display full pooled gene-level statistics and the 10 strongest directionally concordant genes by conjunction p, with unadjusted 95% confidence intervals (selection makes these intervals descriptive). A star indicates conjunction q <0.05, not nominal significance.
+- With official GMT, retain one-to-one symbols identical in both datasets, expressed and variable in both cohorts; require >=15 mapped genes per set. Within each cohort, z-standardize log-CPM genes, average the mapped z-scores and z-standardize the resulting pathway score. Test severity associations with the same linear models. These are sample-level gene-set scores, not GSEA normalized enrichment scores (NES). BH across tested pathways; analogous conjunction analysis. For display, prioritize same-direction pathways then smaller maximum cohort p, up to 12; all tested sets and mapping coverage in CSV. The two cohort standardizations are descriptive and not used for predictive transfer.
+- Refit the L2 logistic probe (C=0.1, StandardScaler) on the opposite cohort only. Estimate partial Pearson correlations of each pathway score with the transferred probe and original CCAS, adjusting for severity and all above covariates within the receiving cohort. BH across the full family of pathway-by-score-by-cohort tests, separately for full and matched analyses. This does not establish mechanism, gene importance, or independence from unmeasured confounders. The molecular and embedding representations originate from related expression data.
+- Full and matched sensitivities are separate families; analysis is post hoc, not preregistered. Consider count-based differential expression and cell-type-specific follow-up with biological collaborators before submission.
+
+## Completed outputs
+All panels were generated from the original four archives and the supplied 2025.1.Hs Hallmark gene-set file. Its SHA-256 is recorded in results/audit.json. The file is not redistributed. The complete figure is available as PNG and TIFF (400 dpi) and SVG (gene scatter rasterized). All gene effects, pathway coverage, severity effects and partial correlations are provided as CSV. Use the same input file with --gmt to reproduce.
+
+## Figure legend
+Figure 8. Exploratory biological interpretation of severity-associated transcriptomic signals and embedding-derived scores. (a) Cross-cohort concordance of adjusted gene-level severity t statistics in full pooled pseudobulk (12,234 genes). (b) Ten directionally concordant genes ranked by the maximum of the two cohort-specific two-sided p values; estimates and nominal 95% confidence intervals from the cohort-specific log2(CPM + 1) regressions. Selection makes these intervals descriptive. (c) Adjusted severity coefficients for up to 12 Hallmark gene-set scores, prioritizing concordant direction and then smaller maximum cohort p value; coefficients are in cohort-specific pathway score standard deviations. (d) Partial Pearson correlations for the same selected pathways with the transferred logistic probe and original CCAS, adjusting for severity, age, sex, time since symptom onset and site where applicable. S, Stephenson; C, COMBAT. The probe is trained on the opposite cohort. Asterisks would indicate BH-adjusted q < 0.05 (conjunction q in panels b/c; association q across all tested pathway-by-score-by-cohort combinations in panel d). No such associations were observed. Complete-case sample sizes: 36 Stephenson and 35 COMBAT. All 49 eligible pathways are reported in the accompanying tables; 1 set was excluded for insufficient mapped genes. This is exploratory and does not establish a molecular mechanism.
+
+References: Squair JW et al. Nat Commun. 2021;12:5692. doi:10.1038/s41467-021-25960-2. Liberzon A et al. Cell Syst. 2015;1:417-425. doi:10.1016/j.cels.2015.12.004.

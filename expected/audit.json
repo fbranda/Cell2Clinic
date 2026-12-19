@@ -1,0 +1,41 @@
+{
+  "shared_ensembl_ids": 24240,
+  "harmonized_types": [
+    "B",
+    "CD4",
+    "CD8",
+    "DC",
+    "HSC",
+    "MAIT",
+    "Mono",
+    "NK",
+    "PB",
+    "gdT"
+  ],
+  "excluded_from_harmonized": {
+    "Stephenson": {
+      "matched": 1250,
+      "full": 13987
+    },
+    "COMBAT": {
+      "matched": 1160,
+      "full": 16524
+    }
+  },
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "missing_clinical": {
+    "Stephenson": [
+      0,
+      0,
+      2
+    ],
+    "COMBAT": [
+      0,
+      0,
+      0
+    ]
+  }
+}

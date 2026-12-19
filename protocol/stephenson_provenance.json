@@ -1,0 +1,55 @@
+{
+  "model": "google/embeddinggemma-biomed",
+  "revision": "a25d1dc4e8aa30d1c18f0dec5562e8fdeb08ef56",
+  "arguments": {
+    "h5ad": "data/raw/stephenson_covid19.h5ad",
+    "manifest": "results/stephenson_preflight/manifest_pilot38.csv",
+    "config": "results/stephenson_preflight/pilot38_config.json",
+    "out": "results/stephenson_pilot38_20261218_094719",
+    "donor_col": "donor_id",
+    "sample_col": "sample_id",
+    "celltype_col": "initial_clustering",
+    "gene_col": "feature_name",
+    "counts": "raw",
+    "canonical_col": 1,
+    "revision": "a25d1dc4e8aa30d1c18f0dec5562e8fdeb08ef56",
+    "device": "cpu",
+    "batch_size": 2,
+    "func": "run"
+  },
+  "config": {
+    "seed": 20261218,
+    "min_cells_per_type": 10,
+    "max_cells_per_type": 10,
+    "anchors": {
+      "mild": [
+        "Acute respiratory infection with mild symptoms and no requirement for supplemental oxygen.",
+        "A patient with acute respiratory illness who remains clinically stable while breathing room air."
+      ],
+      "severe": [
+        "Acute respiratory infection with severe hypoxemia requiring advanced respiratory support.",
+        "A patient with marked respiratory impairment requiring high-flow oxygen, noninvasive ventilation or invasive mechanical ventilation."
+      ],
+      "unrelated_a": [
+        "An isolated wrist fracture without systemic complications."
+      ],
+      "unrelated_b": [
+        "A localized uncomplicated ankle sprain."
+      ]
+    }
+  },
+  "manifest_sha256": "37bc35d846ba6dbe2ed290d82cb06883cea4c86e50bd6bf0b290f3ba8d98be1c",
+  "canonical_sha256": "3cd9511ce920b8314fcea679c68281c1ee2d1e243ad4398a0a54ed5c50545b7d",
+  "python": "3.13.5",
+  "packages": {
+    "torch": "2.16.0",
+    "sentence-transformers": "6.3.0",
+    "transformers": "5.27.1",
+    "anndata": "0.14.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "huggingface-hub": "2.8.0"
+  },
+  "warning": "Exploratory; pretraining overlap unresolved. Permutation assumes exchangeability; no covariate adjustment."
+}

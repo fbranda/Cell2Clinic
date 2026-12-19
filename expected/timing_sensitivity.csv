@@ -1,0 +1,9 @@
+direction,method,days_low,days_high,n,n_severe,auc
+Stephenson_to_COMBAT,CCAS,3.0,25.0,34,18,0.2361111111111111
+Stephenson_to_COMBAT,embedding,3.0,25.0,34,18,0.9236111111111112
+Stephenson_to_COMBAT,clinical,3.0,25.0,34,18,0.84375
+Stephenson_to_COMBAT,matched_HVG,3.0,25.0,34,18,0.9722222222222222
+COMBAT_to_Stephenson,CCAS,4.0,22.0,25,9,0.3055555555555556
+COMBAT_to_Stephenson,embedding,4.0,22.0,25,9,0.8333333333333334
+COMBAT_to_Stephenson,clinical,4.0,22.0,25,9,0.4097222222222222
+COMBAT_to_Stephenson,matched_HVG,4.0,22.0,25,9,0.875

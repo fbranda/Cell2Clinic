@@ -1,0 +1,101 @@
+prompt_id,category,contrast_id,side,text
+clinical_01_mild,clinical,clinical_01,mild,Hospitalized patient with COVID-19 breathing room air without supplemental oxygen.
+clinical_01_severe,clinical,clinical_01,severe,Hospitalized patient with COVID-19 requiring noninvasive or invasive mechanical ventilation.
+clinical_02_mild,clinical,clinical_02,mild,COVID-19 with no requirement for oxygen therapy at the time of assessment.
+clinical_02_severe,clinical,clinical_02,severe,COVID-19 with a requirement for positive-pressure ventilatory support at the time of assessment.
+clinical_03_mild,clinical,clinical_03,mild,SARS-CoV-2 infection managed on a hospital ward without supplemental oxygen.
+clinical_03_severe,clinical,clinical_03,severe,SARS-CoV-2 infection managed with noninvasive ventilation or endotracheal mechanical ventilation.
+clinical_04_mild,clinical,clinical_04,mild,Acute COVID-19 in a hospitalized adult who does not need supplemental oxygen.
+clinical_04_severe,clinical,clinical_04,severe,Acute COVID-19 in a hospitalized adult who needs noninvasive or invasive ventilation.
+clinical_05_mild,clinical,clinical_05,mild,A patient admitted with COVID-19 who is breathing spontaneously on room air.
+clinical_05_severe,clinical,clinical_05,severe,A patient admitted with COVID-19 who requires assisted ventilation.
+clinical_06_mild,clinical,clinical_06,mild,COVID-19 respiratory illness without an oxygen requirement.
+clinical_06_severe,clinical,clinical_06,severe,COVID-19 respiratory illness requiring mechanical ventilatory assistance.
+clinical_07_mild,clinical,clinical_07,mild,Hospital admission for COVID-19 without respiratory support.
+clinical_07_severe,clinical,clinical_07,severe,Hospital admission for COVID-19 with noninvasive or invasive ventilatory support.
+clinical_08_mild,clinical,clinical_08,mild,COVID-19 at clinical sampling: ward care without oxygen supplementation.
+clinical_08_severe,clinical,clinical_08,severe,COVID-19 at clinical sampling: respiratory support with NIV or intubation.
+clinical_09_mild,clinical,clinical_09,mild,A ward patient with acute SARS-CoV-2 infection who remains off oxygen.
+clinical_09_severe,clinical,clinical_09,severe,A patient with acute SARS-CoV-2 infection who requires positive-pressure ventilation.
+clinical_10_mild,clinical,clinical_10,mild,Mild hospitalized COVID-19 without supplemental oxygen.
+clinical_10_severe,clinical,clinical_10,severe,Severe hospitalized COVID-19 requiring noninvasive or invasive ventilation.
+clinical_11_mild,clinical,clinical_11,mild,COVID-19 with spontaneous breathing and no administered oxygen.
+clinical_11_severe,clinical,clinical_11,severe,COVID-19 with assisted breathing by noninvasive or invasive mechanical ventilation.
+clinical_12_mild,clinical,clinical_12,mild,A hospitalized COVID-19 case not receiving oxygen treatment.
+clinical_12_severe,clinical,clinical_12,severe,A hospitalized COVID-19 case receiving mechanical respiratory support.
+clinical_13_mild,clinical,clinical_13,mild,Acute SARS-CoV-2 disease without need for oxygen or ventilatory assistance.
+clinical_13_severe,clinical,clinical_13,severe,Acute SARS-CoV-2 disease with need for noninvasive or invasive ventilatory assistance.
+clinical_14_mild,clinical,clinical_14,mild,"COVID-19 of low respiratory support intensity, managed on room air."
+clinical_14_severe,clinical,clinical_14,severe,"COVID-19 of high respiratory support intensity, managed with assisted ventilation."
+clinical_15_mild,clinical,clinical_15,mild,COVID-19 patient in hospital with no supplemental oxygen requirement.
+clinical_15_severe,clinical,clinical_15,severe,COVID-19 patient in hospital supported by noninvasive ventilation or an endotracheal tube.
+critical_01,critical,,,Critical COVID-19 requiring endotracheal intubation and invasive mechanical ventilation.
+critical_02,critical,,,Invasive ventilation for acute respiratory failure due to COVID-19.
+critical_03,critical,,,An intubated patient with severe SARS-CoV-2 respiratory disease.
+critical_04,critical,,,COVID-19 managed in intensive care with invasive ventilatory support.
+critical_05,critical,,,Critical SARS-CoV-2 infection with invasive respiratory support.
+critical_06,critical,,,Mechanical ventilation through an endotracheal tube in COVID-19.
+critical_07,critical,,,COVID-19 respiratory failure requiring an invasive ventilator.
+critical_08,critical,,,An intensive care patient receiving invasive mechanical ventilation for COVID-19.
+critical_09,critical,,,Acute COVID-19 with intubation for respiratory failure.
+critical_10,critical,,,Critical coronavirus disease requiring invasive assisted ventilation.
+physiology_01_mild,physiology,physiology_01,mild,Acute respiratory illness with adequate oxygenation on room air.
+physiology_01_severe,physiology,physiology_01,severe,Acute respiratory illness with severe impairment of oxygenation.
+physiology_02_mild,physiology,physiology_02,mild,Preserved spontaneous gas exchange during respiratory infection.
+physiology_02_severe,physiology,physiology_02,severe,Markedly impaired gas exchange during respiratory infection.
+physiology_03_mild,physiology,physiology_03,mild,Respiratory infection without clinically important hypoxemia.
+physiology_03_severe,physiology,physiology_03,severe,Respiratory infection with severe hypoxemia.
+physiology_04_mild,physiology,physiology_04,mild,Stable respiratory physiology without oxygen supplementation.
+physiology_04_severe,physiology,physiology_04,severe,Respiratory failure with substantially impaired oxygenation.
+physiology_05_mild,physiology,physiology_05,mild,Adequate oxygenation despite acute respiratory symptoms.
+physiology_05_severe,physiology,physiology_05,severe,Profound oxygenation impairment during acute respiratory illness.
+support_01_mild,support,support_01,mild,Hospital ward care without oxygen supplementation.
+support_01_severe,support,support_01,severe,Hospital care with noninvasive or invasive positive-pressure ventilation.
+support_02_mild,support,support_02,mild,Spontaneous breathing on ambient air without respiratory assistance.
+support_02_severe,support,support_02,severe,Assisted breathing with a mechanical ventilator.
+support_03_mild,support,support_03,mild,No supplemental oxygen or ventilation administered.
+support_03_severe,support,support_03,severe,Noninvasive ventilation or invasive mechanical ventilation administered.
+support_04_mild,support,support_04,mild,Respiratory support level: room air.
+support_04_severe,support,support_04,severe,Respiratory support level: positive-pressure ventilation.
+support_05_mild,support,support_05,mild,No requirement for assisted ventilation or supplemental oxygen.
+support_05_severe,support,support_05,severe,Requirement for assisted ventilation using a mask or endotracheal tube.
+immunology_01,immunology,,,Systemic inflammatory immune activation.
+immunology_02,immunology,,,Dysregulated innate immune responses during viral infection.
+immunology_03,immunology,,,Activation of circulating monocytes in acute inflammation.
+immunology_04,immunology,,,Altered adaptive immune responses during acute viral illness.
+immunology_05,immunology,,,Interferon-associated antiviral immune activation.
+immunology_06,immunology,,,Inflammatory cytokine signaling in peripheral immune cells.
+immunology_07,immunology,,,Changes in circulating T lymphocyte activation.
+immunology_08,immunology,,,Myeloid inflammatory response to respiratory infection.
+immunology_09,immunology,,,Immune cell activation and stress during systemic illness.
+immunology_10,immunology,,,Heterogeneity of the peripheral immune response to infection.
+molecular_01,molecular,,,Increased expression of interferon-stimulated genes.
+molecular_02,molecular,,,Transcriptional signatures of myeloid activation.
+molecular_03,molecular,,,Expression programs associated with T cell activation.
+molecular_04,molecular,,,Inflammatory transcriptional activity in circulating monocytes.
+molecular_05,molecular,,,Cellular gene expression related to antiviral signaling.
+molecular_06,molecular,,,Transcriptional evidence of lymphocyte proliferation.
+molecular_07,molecular,,,Gene expression programs associated with cellular stress.
+molecular_08,molecular,,,Altered transcriptional regulation of innate immune signaling.
+molecular_09,molecular,,,Peripheral blood transcriptional signatures of inflammation.
+molecular_10,molecular,,,Expression profiles associated with antigen processing and presentation.
+healthy_01,healthy,,,A healthy adult without acute illness.
+healthy_02,healthy,,,Normal resting immune physiology in peripheral blood.
+healthy_03,healthy,,,A healthy person without symptoms of infection.
+healthy_04,healthy,,,Physiological homeostasis in an adult.
+healthy_05,healthy,,,An adult without an active respiratory infection.
+healthy_06,healthy,,,Normal respiratory function in a healthy individual.
+healthy_07,healthy,,,Healthy peripheral blood without an acute inflammatory illness.
+healthy_08,healthy,,,An individual with stable physiological function and no acute disease.
+healthy_09,healthy,,,A healthy person breathing normally on room air.
+healthy_10,healthy,,,An adult without a current systemic illness.
+unrelated_01,unrelated,,,An uncomplicated isolated wrist fracture.
+unrelated_02,unrelated,,,A localized ankle sprain without systemic complications.
+unrelated_03,unrelated,,,An isolated shoulder dislocation.
+unrelated_04,unrelated,,,A simple closed fracture of a finger.
+unrelated_05,unrelated,,,A localized meniscal tear of the knee.
+unrelated_06,unrelated,,,Uncomplicated refractive error of the eye.
+unrelated_07,unrelated,,,A small noninflamed benign skin nevus.
+unrelated_08,unrelated,,,An isolated mechanical low back pain episode.
+unrelated_09,unrelated,,,A localized uncomplicated tendon injury.
+unrelated_10,unrelated,,,An uncomplicated dental malocclusion.

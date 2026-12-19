@@ -1,0 +1,34 @@
+{
+  "full": {
+    "tested_pathways": 49,
+    "same_direction": 5,
+    "replication_q_lt_005": 0,
+    "cohort_specific_q_lt_005": {
+      "Stephenson": 16,
+      "COMBAT": 0
+    },
+    "t_stat_spearman": 0.5485714285714286,
+    "embedding_association_tests": 196,
+    "embedding_association_q_lt_005": 0,
+    "min_association_q": 0.7418480196555345,
+    "excluded_pathways": [
+      "HALLMARK_PANCREAS_BETA_CELLS"
+    ]
+  },
+  "matched": {
+    "tested_pathways": 49,
+    "same_direction": 21,
+    "replication_q_lt_005": 0,
+    "cohort_specific_q_lt_005": {
+      "Stephenson": 0,
+      "COMBAT": 1
+    },
+    "t_stat_spearman": 0.29275510204081634,
+    "embedding_association_tests": 196,
+    "embedding_association_q_lt_005": 0,
+    "min_association_q": 0.058537617266495,
+    "excluded_pathways": [
+      "HALLMARK_PANCREAS_BETA_CELLS"
+    ]
+  }
+}

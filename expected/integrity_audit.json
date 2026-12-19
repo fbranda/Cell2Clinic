@@ -1,0 +1,42 @@
+{
+  "Stephenson": {
+    "donors": 38,
+    "positive": 17,
+    "cells": 5370,
+    "patient_shape": [
+      38,
+      768
+    ],
+    "cell_shape": [
+      5370,
+      768
+    ],
+    "finite": true,
+    "max_aggregate_error": 6.27717932633054e-08,
+    "max_score_error": 1.1033937323330119e-06,
+    "revision": "a25d1dc4e8aa30d1c18f0dec5562e8fdeb08ef56",
+    "canonical_sha256": "3cd9511ce920b8314fcea679c68281c1ee2d1e243ad4398a0a54ed5c50545b7d",
+    "sampled_cells_sha256": "bc174968325a8405749907a36fe0e4e8404c94df6215609d42b6bdb03118eea3"
+  },
+  "COMBAT": {
+    "donors": 35,
+    "positive": 18,
+    "cells": 4530,
+    "patient_shape": [
+      35,
+      768
+    ],
+    "cell_shape": [
+      4530,
+      768
+    ],
+    "finite": true,
+    "max_aggregate_error": 5.0751574387497556e-08,
+    "max_score_error": 1.2104110189703476e-06,
+    "revision": "a25d1dc4e8aa30d1c18f0dec5562e8fdeb08ef56",
+    "canonical_sha256": "3cd9511ce920b8314fcea679c68281c1ee2d1e243ad4398a0a54ed5c50545b7d",
+    "sampled_cells_sha256": "afc82fe93b0f5f3dedc2dff87a5c9651b59220dc52eee0ff2f4f8af041d408e5"
+  },
+  "literal_id_overlap": 0,
+  "benchmark_rerun_exact_csv_equal": true
+}

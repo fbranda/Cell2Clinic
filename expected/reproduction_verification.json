@@ -1,0 +1,23 @@
+{
+  "passed": [
+    "metrics.csv",
+    "paired_differences.csv",
+    "extended_metrics.csv",
+    "extended_deltas.csv",
+    "timing_sensitivity.csv",
+    "prompt_contrast_metrics.csv",
+    "compression_transfer.csv",
+    "site_permutation.json",
+    "biology gene-level audit",
+    "biology pathway summary"
+  ],
+  "input_sha256": {
+    "Cell2Clinic_pilot38_results.zip": "48828356b7c94c74c6e0a552ecfda99b8e880d3bdc9151c12825f359042ab1e9",
+    "Cell2Clinic_COMBAT_results.zip": "b9e869fb23ee3a71d448ea81665830d0c2dab4e16da11611f93e87c228cd1d26",
+    "Cell2Clinic_pseudobulk_results.zip": "8fc97d1df06bfa4d5265131732a6abfb46ca31e1cf9e52043d52a30d3153fe4b",
+    "Cell2Clinic_COMBAT_pseudobulk.zip": "d802e7232d125eb96f0bd10a6534c5eecbb4ab8a1409c20cc48608c36ae0e1be",
+    "Cell2Clinic_semantic_results.zip": "f24ffb7cb9a5c59af541ac118cf940cc7c824978e802416eb463aa45e659c0ec"
+  },
+  "gmt_sha256": "f22066af72e215ccb7b89d88e492c07e1eef17534c2ca7b0f9902cfecbbdd8e9",
+  "note": "Downstream numerical reproduction only; no new model inference or independent clinical validation."
+}

@@ -1,0 +1,30 @@
+{
+  "n_complete_case": {
+    "Stephenson": 36,
+    "COMBAT": 35
+  },
+  "n_severe_complete_case": {
+    "Stephenson": 15,
+    "COMBAT": 18
+  },
+  "covariates": "age (approximate when grouped), sex, days from symptom onset; site fixed effects where multiple sites",
+  "results": {
+    "full": {
+      "tested_genes": 12234,
+      "concordant": 5654,
+      "replication_q_lt_005": 0,
+      "rho": 0.24987127010933727
+    },
+    "matched": {
+      "tested_genes": 13477,
+      "concordant": 7059,
+      "replication_q_lt_005": 0,
+      "rho": 0.132827469743019
+    }
+  },
+  "gmt": {
+    "filename": "h.all.v2025.1.Hs.symbols.txt",
+    "sha256": "f22066af72e215ccb7b89d88e492c07e1eef17534c2ca7b0f9902cfecbbdd8e9",
+    "sets": 50
+  }
+}

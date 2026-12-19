@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software using the final approved citation."
+title: Cell2Clinic
+type: software
+authors:
+  - family-names: "REPLACE_WITH_APPROVED_AUTHOR"
+    given-names: "REPLACE_WITH_APPROVED_NAME"
+version: 0.1.0
+# Add actual release URL, DOI and ORCIDs only after approval.
